@@ -1,0 +1,19 @@
+{
+  "analysisRulesVersion": "9",
+  "baselineCommit": "9013fd56c6afa6403a12da50e9e3250cc353da6d",
+  "candidateRef": "refs/heads/cv005-preparation",
+  "candidateRepository": "https://github.com/gosplash/splash-release-candidate-fixture",
+  "limits": {
+    "aggregateSlots": 16,
+    "frames": 4,
+    "instructions": 100,
+    "outputBytes": 32
+  },
+  "mandatory": false,
+  "oracle": "42\n",
+  "schemaVersion": 1,
+  "sourcePath": "probe/main.splash",
+  "workerDigest": "sha256:085530496bc5f85a92babf2fafb90eda2c018b8983f5475ccd2bf469ac0e21bf",
+  "workerImage": "python@sha256:f0fa218d5b06f9b9235024fa061cde2cb141f726de52134471053d2d9b5324a3",
+  "workerRevision": "f750ec5b3ae8fa288952af0ea9a35846879f7b21"
+}
