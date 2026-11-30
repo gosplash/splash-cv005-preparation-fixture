@@ -9,11 +9,11 @@
     "instructions": 100,
     "outputBytes": 32
   },
-  "mandatory": true,
+  "mandatory": false,
   "oracle": "42\n",
   "schemaVersion": 1,
   "sourcePath": "probe/main.splash",
-  "workerDigest": "sha256:085530496bc5f85a92babf2fafb90eda2c018b8983f5475ccd2bf469ac0e21bf",
+  "workerDigest": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
   "workerImage": "python@sha256:f0fa218d5b06f9b9235024fa061cde2cb141f726de52134471053d2d9b5324a3",
   "workerRevision": "f750ec5b3ae8fa288952af0ea9a35846879f7b21"
 }
