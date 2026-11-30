@@ -6,7 +6,7 @@
   "limits": {
     "aggregateSlots": 16,
     "frames": 4,
-    "instructions": 100,
+    "instructions": 99,
     "outputBytes": 32
   },
   "mandatory": false,
